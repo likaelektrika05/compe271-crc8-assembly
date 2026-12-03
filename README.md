@@ -42,7 +42,6 @@ The assembly function reads its arguments from the stack (`8(%ebp)` = data point
 | `main.c` | C driver: sender/receiver simulation, random bit flip, output |
 | `crc.S` | CRC-8 in IA-32 assembly (AT&T syntax) |
 | `Final.cbp` | Code::Blocks project file |
-| `docs/Final_Project_Report.pdf` | Full project report (design, pseudocode, output, bugs) |
 
 ## Build and run
 
